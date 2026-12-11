@@ -1,0 +1,286 @@
+/* Paleta de colores: Gris plata #E0E0E0, Negro #000000 , Blanco #FFFFF */
+/* Tipografias titulo:Lexend Zetta Subtitulo:Playwrite IT Trad */
+/* estilos generales */
+* { 
+    margin: 0;
+    padding: 0; }
+    /* Mobile*/
+body {
+    background-color: #E0E0E0;
+    color: #000000;
+}
+
+/*header*/
+/* estilo de titulos */
+.fondonabar {
+  background-color: #E0E0E0;
+}
+h1 {
+    font-family: "Lexend Zetta", sans-serif;
+    color: #000000;
+    font-size: 30px;
+    font-weight: 150;
+    margin: 7px
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 20px;
+}
+
+
+/* main */
+
+h2 {
+   font-family: "Playwrite IT Trad", cursive;
+    color: #000000;
+    font-size: 25px;
+    font-weight: 300;
+    text-align: center;
+}
+
+/* estilos */
+
+h3,
+p {
+    font-family: 'Inter Regular', sans-serif;
+    color: #000000;
+        padding: 10px;
+    text-align: center;
+}
+
+h3 {
+    font-family: 'Inter Regular', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+/*botones*/
+.consultar {background-color: #E0E0E0;
+color: #000000;
+transition: all 2s;}
+.consultar:hover { background-color: #000000;
+    color: #E0E0E0;
+    transition: 2s;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #000000;
+}
+
+.navbar .nav-link.active,
+.navbar .navbar-brand.active {
+    color: #fff;
+}
+
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover {
+    color: #fff;
+}
+#enviar {background-color: #E0E0E0;
+color: #000000;}
+#enviar:focus {background-color: #000000;
+    color: #ff0000;
+}  
+/*botones*/
+/* footer */
+
+/*box model*/
+
+/*flexbox*/
+/*empieza la diferencia*/
+header {
+     display: flex;
+     flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 15px 30px;
+
+}
+
+header nav ul {
+    text-decoration: none;
+    list-style: none;     
+    display: flex;
+    gap: 15px;
+    margin: 7px
+}
+    
+.bannerindex img{
+   width: 100%;
+
+}
+.cardsindex {
+   display: grid;
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 30px;
+    text-align: center;
+        grid-template-areas:
+        "dijes"
+        "llaveros"
+        "mates"
+        "mascotas";
+}
+#carousel-index {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#carousel-index .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+/* Archivo productos */
+.cardsproductos article img {
+    width: 100%;
+
+    object-fit: cover;
+    display: block;
+    }
+.cardsproductos {
+     display: flex;
+     flex-direction: column;
+    justify-content: space-around;
+    gap: 15px;
+
+}
+.cardsproductos article {
+    border: solid 1px black;
+    border-radius: 15PX;
+    padding: 15px;
+
+
+}
+.sectioncardsproductos h2{
+   text-align: center;
+ margin: 0 0 20px 0;
+}
+.sectioncardsproductos {
+   padding: 15px;
+
+}
+.accordion-item {
+    background-color: #E0E0E0;
+    width: 50%;
+   margin-left: 100px;
+}
+
+.accordion-button {
+    background-color: #E0E0E0;
+    color: #000000;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #E0E0E0;
+    color: #000000;
+    
+}
+
+.accordion-body {
+    background-color: #E0E0E0;
+    color: #000000;
+    text-align: center;
+}
+
+/* desktop*/
+@media (min-width: 1024px){
+header {
+     display: flex;
+     flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 15px 30px;
+
+}
+
+header nav ul {
+    text-decoration: none;
+    list-style: none;     
+    display: flex;
+    gap: 30px;
+    
+/* archivo index */
+}
+h1 {
+    font-family: "Lexend Zetta", sans-serif;
+    color: #000000;
+    font-size: 50px;
+    font-weight: 150;
+}
+.bannerindex img{
+   width: 100%;
+}
+
+
+h2 {
+   font-family: "Playwrite IT Trad", cursive;
+    color: #000000;
+    font-size: 40px;
+    font-weight: 300;
+}
+
+
+
+.cardsindex article {
+    border: solid 1px black;
+    border-radius: 15px;
+    padding: 10px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+    .cardsindex article img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    min-height: 400px;
+    display: block;
+}
+
+
+.cardsindex article figcaption {
+    font-size: 16px;
+    text-align: left;
+    margin: 10px 0 0;
+    overflow-wrap: break-word;
+}
+/* Archivo productos */
+.cardsproductos article img {
+    width: 100%;
+
+    object-fit: cover;
+    display: block;
+    }
+.cardsproductos {
+     display: flex;
+     flex-direction: row;
+    justify-content: space-around;
+    gap: 15px;
+
+}
+.cardsproductos article {
+    border: solid 1px black;
+    border-radius: 15PX;
+    padding: 15px;
+
+
+}
+.sectioncardsproductos h2{
+   text-align: center;
+ margin: 0 0 20px 0;
+}
+.sectioncardsproductos {
+   padding: 15px;
+
+}
+.accordion-item {
+    background-color: #E0E0E0;
+    width: 50%;
+   margin-left: 350px;
+}
+}
