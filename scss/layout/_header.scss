@@ -1,0 +1,12 @@
+// Encabezado
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 15px 30px;
+
+    @media (min-width: 1024px) {
+        flex-direction: row;
+    }
+}

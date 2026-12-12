@@ -1,0 +1,18 @@
+// Variables y herramientas
+@use "utilities/variables";
+@use "utilities/mixins";
+
+// Estilos generales
+@use "base/base";
+@use "base/tipografia";
+
+// Estructura del sitio
+@use "layout/header";
+@use "layout/footer";
+@use "layout/nav";
+
+// Componentes
+@use "components/buttons";
+@use "components/cards";
+@use "components/accordion";
+@use "components/forms";

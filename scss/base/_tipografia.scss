@@ -1,0 +1,52 @@
+@use "../utilities/variables" as *;
+
+// Títulos principales
+h1 {
+    font-family: $fuente-titulo;
+    color: $color-negro;
+    font-size: 30px;
+    font-weight: 150;
+    margin: 7px;
+}
+
+h2 {
+    font-family: $fuente-subtitulo;
+    color: $color-negro;
+    font-size: 25px;
+    font-weight: 300;
+    text-align: center;
+}
+
+h3 {
+    font-family: $fuente-texto;
+    color: $color-negro;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 10px;
+    text-align: center;
+}
+
+// Textos
+p {
+    font-family: $fuente-texto;
+    color: $color-negro;
+    padding: 10px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: $color-negro;
+    font-size: 20px;
+}
+
+// Tamaños para computadora
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 50px;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+}

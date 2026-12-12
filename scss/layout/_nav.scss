@@ -1,0 +1,35 @@
+@use "../utilities/variables" as *;
+
+// Fondo de la navbar
+.fondonabar {
+    background-color: $color-fondo;
+}
+
+// Enlaces del menú
+.navbar {
+    .nav-link,
+    .navbar-brand {
+        color: $color-negro;
+
+        &:hover {
+            color: $color-blanco;
+        }
+    }
+
+    .nav-link.active,
+    .navbar-brand.active {
+        color: $color-blanco;
+    }
+}
+
+// Lista de navegación
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 7px;
+
+    @media (min-width: 1024px) {
+        gap: 30px;
+    }
+}
