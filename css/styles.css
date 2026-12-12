@@ -78,11 +78,19 @@ transition: all 2s;}
 .navbar .navbar-brand:hover {
     color: #fff;
 }
-#enviar {background-color: #E0E0E0;
-color: #000000;}
-#enviar:focus {background-color: #000000;
-    color: #ff0000;
-}  
+#enviar {
+    background-color: #E0E0E0;
+    color: #000000;
+    border: 1px solid #000000;
+    transition: all 0.3s ease;
+}
+
+#enviar:hover {
+    background-color: #000000;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
 /*botones*/
 /* footer */
 
