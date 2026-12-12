@@ -91,6 +91,17 @@ transition: all 2s;}
     transform: scale(1.05);
 }
 
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
 /*botones*/
 /* footer */
 footer img {
@@ -294,4 +305,9 @@ h2 {
     width: 50%;
    margin-left: 350px;
 }
+ form {
+        width: 70%;
+        max-width: 800px;
+        margin: 30px auto;
+    }
 }
