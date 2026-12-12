@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "sass": "sass --no-source-map scss/main.scss css/styles.css"
+  },
   "devDependencies": {
     "sass": "^1.109.0"
   }
