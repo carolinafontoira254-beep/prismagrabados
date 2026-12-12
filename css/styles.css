@@ -93,6 +93,9 @@ transition: all 2s;}
 
 /*botones*/
 /* footer */
+footer img {
+    margin: 15px;
+}
 
 /*box model*/
 
