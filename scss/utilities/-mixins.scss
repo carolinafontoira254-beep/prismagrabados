@@ -1,4 +1,0 @@
-// Transiciones reutilizables
-@mixin transicion($duracion: 0.3s) {
-    transition: all $duracion ease;
-}
