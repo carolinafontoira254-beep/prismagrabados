@@ -53,9 +53,7 @@
     }
 }
 
-// Tarjetas de productos
 
-// Tarjetas de productos
 .cardsproductos {
     display: grid;
     grid-template-columns: 1fr;
@@ -72,7 +70,7 @@
         padding: 15px;
         min-width: 0;
 
-        // Animación de las tarjetas
+    
         transition: transform 0.4s ease, box-shadow 0.4s ease;
 
         &:hover {
@@ -89,7 +87,6 @@
     }
 }
 
-// Sección de tarjetas
 .sectioncardsproductos {
     padding: 15px;
 
