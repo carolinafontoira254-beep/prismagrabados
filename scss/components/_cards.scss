@@ -54,13 +54,16 @@
 }
 
 // Tarjetas de productos
+
+// Tarjetas de productos
 .cardsproductos {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
 
+    // Formato computadora
     @media (min-width: 1024px) {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(4, 1fr);
     }
 
     article {
@@ -69,14 +72,24 @@
         padding: 15px;
         min-width: 0;
 
+        // Animación de las tarjetas
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+        &:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 18px (0, 0, 0, 0.15);
+        }
+
         img {
             width: 100%;
-            height: 250px;
-            object-fit: cover;
+            height: 300px;
+            object-fit: scale-down;
             display: block;
         }
     }
 }
+
+// Sección de tarjetas
 .sectioncardsproductos {
     padding: 15px;
 
