@@ -82,10 +82,14 @@ footer img {
 .navbar .nav-link:hover,
 .navbar .navbar-brand:hover {
   color: #FFFFFF;
+  background-color: #000;
+  border-radius: 10px;
 }
 .navbar .nav-link.active,
 .navbar .navbar-brand.active {
   color: #FFFFFF;
+  background-color: #000;
+  border-radius: 10px;
 }
 
 header nav ul {
@@ -144,7 +148,6 @@ header nav ul {
   gap: 55px;
   padding: 30px;
   text-align: center;
-  grid-template-areas: "dijes" "llaveros" "mates" "mascotas";
 }
 @media (min-width: 1024px) {
   .cardsindex article {

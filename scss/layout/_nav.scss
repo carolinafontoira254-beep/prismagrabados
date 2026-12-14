@@ -13,12 +13,16 @@
 
         &:hover {
             color: $color-blanco;
+            background-color: #000;
+             border-radius: 10px;
         }
     }
 
     .nav-link.active,
     .navbar-brand.active {
         color: $color-blanco;
+        background-color: #000;
+         border-radius: 10px;
     }
    
 }
